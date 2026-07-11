@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "707205210754",
+    "project_id": "bridgeconnect-7f0f6",
+    "storage_bucket": "bridgeconnect-7f0f6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:707205210754:android:cfb5aca054457b75aeca9b",
+        "android_client_info": {
+          "package_name": "com.example.bridgeconnect"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDI9FbwDB4noHAG8J8eCtk5DeA5l2VSHTY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
